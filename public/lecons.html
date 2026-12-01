@@ -216,7 +216,7 @@
                 <div class="flex justify-end text-amber-300 text-sm">✦</div>
             </div>
             <!-- Leçon 2 (Fatha, Kasra et Damma) -->
-            <div onclick="alert('Leçon 2 : Fatha, Kasra et Damma')" class="shine-effect glass-panel border border-white/15 hover:border-emerald-300/40 hover:-translate-y-1 active:scale-98 rounded-[24px_16px_24px_16px] p-4 shadow-lg shadow-black/25 transition-all duration-200 flex flex-col justify-between min-h-[160px] cursor-pointer opacity-90">
+            <div onclick="gererClicLecon2()" class="shine-effect glass-panel border border-white/15 hover:border-emerald-300/40 hover:-translate-y-1 active:scale-98 rounded-[24px_16px_24px_16px] p-4 shadow-lg shadow-black/25 transition-all duration-200 flex flex-col justify-between min-h-[160px] cursor-pointer opacity-90">
                 <div class="flex items-center justify-between"><span class="w-7 h-7 rounded-xl bg-white/10 border border-white/10 text-slate-200 font-black text-xs flex items-center justify-center">2</span><span>🔒</span></div>
                 <div class="my-auto text-center py-2"><p lang="ar" dir="rtl" class="font-arabic text-3xl text-amber-100/80 m-0">بَ بِ بُ</p><p class="text-xs font-bold text-slate-200 mt-2 m-0">Fatha, Kasra et Damma</p></div>
             </div>
@@ -365,6 +365,22 @@
                 return;
             }
             window.location.href = 'alphabet-partie1.html';
+        }
+
+        function aPayeOuDebloqueLecon2() {
+            return (
+                localStorage.getItem('coranAppIsPremium') === 'true' ||
+                localStorage.getItem('coranAppPremiumPaye') === 'true' ||
+                localStorage.getItem('coranAppLecon2Debloquee') === 'true'
+            );
+        }
+
+        function gererClicLecon2() {
+            if (window.estModeAdministrateur() || aPayeOuDebloqueLecon2()) {
+                window.location.href = 'leçon2.html';
+                return;
+            }
+            alert('Cette leçon est réservée aux élèves ayant payé l’offre Premium (2 000 FCFA).');
         }
 
         document.addEventListener("DOMContentLoaded", () => {

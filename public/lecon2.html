@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr" class="light" style="color-scheme: light;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Leçon 2 : Fatha, Kasra et Damma - LE VERIDIQUE A-Z</title>
+
+    <!-- PWA Configuration -->
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#091326">
+    <meta name="google" content="notranslate">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Polices d'écriture arabes (Amiri & Scheherazade) -->
+    <style type="text/css">
+        @font-face {font-family:'Amiri';font-style:normal;font-weight:400;src:url(/cf-fonts/s/amiri/5.2.8/arabic/400/normal.woff2);font-display:swap;}
+        @font-face {font-family:'Amiri Quran';font-style:normal;font-weight:400;src:url(/cf-fonts/s/amiri-quran/5.2.10/arabic/400/normal.woff2);font-display:swap;}
+        @font-face {font-family:'Scheherazade New';font-style:normal;font-weight:400;src:url(/cf-fonts/s/scheherazade-new/5.2.8/arabic/400/normal.woff2);font-display:swap;}
+
+        .font-arabic {
+            font-family: 'Amiri Quran', 'Scheherazade New', Amiri, serif;
+        }
+
+        .bg-page {
+            background:
+                radial-gradient(ellipse 85% 55% at 15% 6%, rgba(16, 185, 129, 0.16) 0%, transparent 60%),
+                radial-gradient(ellipse 80% 60% at 88% 14%, rgba(245, 158, 11, 0.15) 0%, transparent 62%),
+                linear-gradient(165deg, #091326 0%, #0d1c36 52%, #060c18 100%);
+        }
+
+        .glass-panel {
+            background: linear-gradient(150deg, rgba(20, 35, 62, 0.85) 0%, rgba(10, 19, 36, 0.94) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        @keyframes driftOrb {
+            0%, 100% { transform: translate(0px, 0px) scale(1); }
+            50% { transform: translate(18px, -14px) scale(1.06); }
+        }
+
+        @keyframes shineSweep {
+            0% { transform: translateX(-140%) skewX(-18deg); }
+            100% { transform: translateX(240%) skewX(-18deg); }
+        }
+
+        .animate-drift-orb {
+            animation: driftOrb 9s ease-in-out infinite;
+        }
+
+        .shine-effect {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shine-effect::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+            transform: translateX(-140%) skewX(-18deg);
+            pointer-events: none;
+        }
+
+        .shine-effect:hover::after {
+            animation: shineSweep 0.85s ease forwards;
+        }
+    </style>
+</head>
+
+<body class="bg-page text-slate-100 m-0 p-0 min-h-screen flex flex-col relative overflow-x-hidden antialiased selection:bg-emerald-400/30 selection:text-emerald-200">
+
+    <!-- Orbes lumineux décoratifs -->
+    <div class="fixed top-0 right-0 w-80 h-80 rounded-full bg-emerald-400/10 blur-3xl -translate-y-1/3 translate-x-1/3 pointer-events-none animate-drift-orb z-0"></div>
+    <div class="fixed top-1/2 left-0 w-72 h-72 rounded-full bg-amber-400/10 blur-3xl -translate-x-1/2 pointer-events-none animate-drift-orb z-0" style="animation-delay: -4s;"></div>
+    <div class="fixed bottom-0 right-1/4 w-96 h-96 rounded-full bg-teal-500/10 blur-3xl translate-y-1/3 pointer-events-none animate-drift-orb z-0" style="animation-delay: -7s;"></div>
+
+    <!-- EN-TÊTE -->
+    <header class="relative z-10 glass-panel text-white pt-6 pb-7 px-5 sm:px-6 shadow-2xl shadow-black/35 border-b border-emerald-300/15 rounded-b-[32px]">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center justify-between gap-2 mb-5">
+                <button type="button" onclick="window.location.href='lecons.html'" class="shine-effect inline-flex items-center gap-2 text-[#091326] hover:brightness-105 hover:-translate-y-0.5 active:scale-95 text-sm font-extrabold cursor-pointer bg-gradient-to-r from-emerald-50 to-white px-4 py-2 rounded-2xl border border-emerald-200/70 shadow-md transition-all duration-200">
+                    ← Mes Leçons
+                </button>
+                <span id="adminBadgeLecon2" style="display: none;" class="hidden inline-flex items-center gap-1.5 bg-amber-400/15 border border-amber-400/40 text-amber-200 px-3.5 py-1.5 rounded-full text-xs font-extrabold tracking-wide shadow-sm">
+                    🛡️ Admin · Accès direct
+                </span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+                <div>
+                    <p class="text-[11px] font-black uppercase tracking-widest text-amber-300/90 m-0">Leçon 2 sur 29 · Niveau 1 Débutant</p>
+                    <h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight mt-1 m-0 text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-100 to-emerald-200">
+                        Fatha, Kasra et Damma
+                    </h1>
+                </div>
+                <span class="inline-flex items-center gap-2 self-start sm:self-auto bg-emerald-500/15 border border-emerald-300/30 px-3.5 py-1.5 rounded-full text-xs font-extrabold text-emerald-200">
+                    Voyelles courtes · Alif
+                </span>
+            </div>
+
+            <!-- Onglets Leçon / Exercice -->
+            <div class="mt-6 flex items-center justify-center gap-3">
+                <button type="button" id="btnOngletLecon" onclick="changerOnglet('lecon')" class="shine-effect px-6 py-2.5 rounded-2xl text-sm font-black cursor-pointer transition-all bg-gradient-to-r from-amber-300 via-amber-400 to-emerald-300 text-slate-950 shadow-lg">
+                    📖 Leçon
+                </button>
+                <button type="button" id="btnOngletExercice" onclick="changerOnglet('exercice')" class="shine-effect px-6 py-2.5 rounded-2xl text-sm font-black cursor-pointer transition-all bg-white/10 hover:bg-white/15 text-slate-200 border border-white/15">
+                    ✍️ Exercice
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main class="relative z-10 flex-1 max-w-4xl w-full mx-auto px-5 sm:px-6 py-6 space-y-6">
+
+        <!-- SECTION LEÇON -->
+        <section id="sectionLecon" class="space-y-6">
+            <!-- Introduction -->
+            <div class="glass-panel border border-emerald-300/25 rounded-[28px_18px_28px_18px] p-5 sm:p-6 shadow-xl shadow-black/30">
+                <div class="flex items-center gap-2.5 mb-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-300"></span>
+                    <h2 class="text-base sm:text-lg font-black text-white m-0">Introduction aux voyelles courtes</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed m-0">
+                    Les voyelles courtes (<span lang="ar" dir="rtl" class="font-arabic text-base text-amber-200">الحركات</span>) sont de petits signes placés au-dessus ou au-dessous d'une lettre pour indiquer sa prononciation brève. Commençons avec la lettre <strong class="text-amber-200">1. Alif</strong> munie de la <strong class="text-emerald-200">Fatha</strong>, de la <strong class="text-emerald-200">Kasra</strong> et de la <strong class="text-emerald-200">Damma</strong>.
+                </p>
+            </div>
+
+            <!-- 1. ALIF : FATHA, KASRA ET DAMMA -->
+            <div class="glass-panel border border-amber-300/30 rounded-[28px_20px_28px_20px] p-5 sm:p-6 shadow-2xl shadow-black/35">
+                <div class="flex items-center justify-between gap-2 mb-5 pb-3 border-b border-white/10">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-300 to-amber-400 text-slate-950 font-black text-sm flex items-center justify-center shadow">1</span>
+                        <div>
+                            <h3 class="text-base sm:text-lg font-black text-white m-0">Alif (أ / إ / أُ) — Fatha, Kasra et Damma</h3>
+                            <p class="text-xs text-slate-300 m-0 mt-0.5">Clique sur chaque carte pour écouter la prononciation</p>
+                        </div>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-amber-200 bg-amber-400/15 border border-amber-300/30 px-3 py-1 rounded-full">3 voyelles</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <!-- Fatha sur Alif -->
+                    <div onclick="prononcerVoyelle('أَ', 'a')" class="shine-effect bg-white/[0.04] hover:bg-white/[0.08] border border-emerald-300/25 hover:border-amber-300/60 rounded-[22px_14px_22px_14px] p-5 cursor-pointer transition-all hover:-translate-y-1 flex flex-col justify-between min-h-[185px] group">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black text-amber-300 bg-amber-400/15 px-2.5 py-0.5 rounded-full border border-amber-300/30">Fatha ( ـَ )</span>
+                            <span class="text-xs text-emerald-300 font-bold">🔊</span>
+                        </div>
+                        <div class="my-3 text-center">
+                            <p lang="ar" dir="rtl" class="font-arabic text-5xl text-amber-100 m-0 group-hover:scale-105 transition-transform">أَ</p>
+                        </div>
+                        <div class="text-center border-t border-white/10 pt-2.5">
+                            <p class="text-xs font-extrabold text-white m-0">Son : <span class="text-amber-200">A</span> bref</p>
+                            <p class="text-[11px] text-slate-300 m-0 mt-0.5">Signe au-dessus (bouche ouverte)</p>
+                        </div>
+                    </div>
+
+                    <!-- Kasra sur Alif -->
+                    <div onclick="prononcerVoyelle('إِ', 'i')" class="shine-effect bg-white/[0.04] hover:bg-white/[0.08] border border-emerald-300/25 hover:border-amber-300/60 rounded-[14px_22px_14px_22px] p-5 cursor-pointer transition-all hover:-translate-y-1 flex flex-col justify-between min-h-[185px] group">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black text-emerald-300 bg-emerald-500/15 px-2.5 py-0.5 rounded-full border border-emerald-300/30">Kasra ( ـِ )</span>
+                            <span class="text-xs text-emerald-300 font-bold">🔊</span>
+                        </div>
+                        <div class="my-3 text-center">
+                            <p lang="ar" dir="rtl" class="font-arabic text-5xl text-amber-100 m-0 group-hover:scale-105 transition-transform">إِ</p>
+                        </div>
+                        <div class="text-center border-t border-white/10 pt-2.5">
+                            <p class="text-xs font-extrabold text-white m-0">Son : <span class="text-emerald-200">I</span> bref</p>
+                            <p class="text-[11px] text-slate-300 m-0 mt-0.5">Signe au-dessous (hamza sous l'Alif)</p>
+                        </div>
+                    </div>
+
+                    <!-- Damma sur Alif -->
+                    <div onclick="prononcerVoyelle('أُ', 'ou')" class="shine-effect bg-white/[0.04] hover:bg-white/[0.08] border border-emerald-300/25 hover:border-amber-300/60 rounded-[22px_14px_22px_14px] p-5 cursor-pointer transition-all hover:-translate-y-1 flex flex-col justify-between min-h-[185px] group">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black text-teal-300 bg-teal-500/15 px-2.5 py-0.5 rounded-full border border-teal-300/30">Damma ( ـُ )</span>
+                            <span class="text-xs text-emerald-300 font-bold">🔊</span>
+                        </div>
+                        <div class="my-3 text-center">
+                            <p lang="ar" dir="rtl" class="font-arabic text-5xl text-amber-100 m-0 group-hover:scale-105 transition-transform">أُ</p>
+                        </div>
+                        <div class="text-center border-t border-white/10 pt-2.5">
+                            <p class="text-xs font-extrabold text-white m-0">Son : <span class="text-teal-200">Ou</span> bref</p>
+                            <p class="text-[11px] text-slate-300 m-0 mt-0.5">Signe au-dessus (lèvres arrondies)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION EXERCICE -->
+        <section id="sectionExercice" class="hidden space-y-6 pb-10">
+            <div class="glass-panel border border-emerald-300/25 rounded-[28px_18px_28px_18px] p-5 sm:p-6 shadow-xl shadow-black/30">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <h2 class="text-base sm:text-lg font-black text-white m-0">Exercice : Reconnaître Fatha, Kasra et Damma sur Alif</h2>
+                    <span id="scoreExerciceLecon2" class="text-xs font-black text-amber-200 bg-amber-400/15 border border-amber-300/30 px-3 py-1 rounded-full">Score : 0 / 3</span>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white/[0.04] border border-white/10 rounded-2xl p-4">
+                        <p class="text-xs sm:text-sm font-bold text-slate-200 m-0 mb-3">1. Quel signe porte <span lang="ar" dir="rtl" class="font-arabic text-2xl text-amber-200 mx-1">إِ</span> (son « i » bref) ?</p>
+                        <div class="flex flex-wrap gap-2.5">
+                            <button type="button" onclick="verifierReponse(1, 'kasra', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Kasra ( ـِ )</button>
+                            <button type="button" onclick="verifierReponse(1, 'fatha', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Fatha ( ـَ )</button>
+                            <button type="button" onclick="verifierReponse(1, 'damma', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Damma ( ـُ )</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white/[0.04] border border-white/10 rounded-2xl p-4">
+                        <p class="text-xs sm:text-sm font-bold text-slate-200 m-0 mb-3">2. Quel signe porte <span lang="ar" dir="rtl" class="font-arabic text-2xl text-amber-200 mx-1">أُ</span> (son « ou » bref) ?</p>
+                        <div class="flex flex-wrap gap-2.5">
+                            <button type="button" onclick="verifierReponse(2, 'fatha', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Fatha ( ـَ )</button>
+                            <button type="button" onclick="verifierReponse(2, 'damma', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Damma ( ـُ )</button>
+                            <button type="button" onclick="verifierReponse(2, 'kasra', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Kasra ( ـِ )</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white/[0.04] border border-white/10 rounded-2xl p-4">
+                        <p class="text-xs sm:text-sm font-bold text-slate-200 m-0 mb-3">3. Quel signe porte <span lang="ar" dir="rtl" class="font-arabic text-2xl text-amber-200 mx-1">أَ</span> (son « a » bref) ?</p>
+                        <div class="flex flex-wrap gap-2.5">
+                            <button type="button" onclick="verifierReponse(3, 'damma', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Damma ( ـُ )</button>
+                            <button type="button" onclick="verifierReponse(3, 'kasra', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Kasra ( ـِ )</button>
+                            <button type="button" onclick="verifierReponse(3, 'fatha', this)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-emerald-500/25 border border-white/15 cursor-pointer transition">Fatha ( ـَ )</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        function estModeAdministrateur() {
+            return localStorage.getItem('coranAppIsAdmin') === 'true';
+        }
+
+        function aPayeOuDebloque() {
+            return (
+                localStorage.getItem('coranAppIsPremium') === 'true' ||
+                localStorage.getItem('coranAppPremiumPaye') === 'true' ||
+                localStorage.getItem('coranAppLecon2Debloquee') === 'true'
+            );
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!estModeAdministrateur() && !aPayeOuDebloque()) {
+                alert('Accès réservé aux administrateurs ou aux élèves ayant payé l’offre Premium.');
+                window.location.href = 'lecons.html';
+                return;
+            }
+            const badge = document.getElementById('adminBadgeLecon2');
+            if (estModeAdministrateur() && badge) {
+                badge.classList.remove('hidden');
+                badge.style.display = 'inline-flex';
+            }
+        });
+
+        function changerOnglet(onglet) {
+            const secLecon = document.getElementById('sectionLecon');
+            const secExercice = document.getElementById('sectionExercice');
+            const btnLecon = document.getElementById('btnOngletLecon');
+            const btnExercice = document.getElementById('btnOngletExercice');
+
+            if (onglet === 'exercice') {
+                secLecon.classList.add('hidden');
+                secExercice.classList.remove('hidden');
+                btnExercice.className = "shine-effect px-6 py-2.5 rounded-2xl text-sm font-black cursor-pointer transition-all bg-gradient-to-r from-amber-300 via-amber-400 to-emerald-300 text-slate-950 shadow-lg";
+                btnLecon.className = "shine-effect px-6 py-2.5 rounded-2xl text-sm font-black cursor-pointer transition-all bg-white/10 hover:bg-white/15 text-slate-200 border border-white/15";
+            } else {
+                secExercice.classList.add('hidden');
+                secLecon.classList.remove('hidden');
+                btnLecon.className = "shine-effect px-6 py-2.5 rounded-2xl text-sm font-black cursor-pointer transition-all bg-gradient-to-r from-amber-300 via-amber-400 to-emerald-300 text-slate-950 shadow-lg";
+                btnExercice.className = "shine-effect px-6 py-2.5 rounded-2xl text-sm font-black cursor-pointer transition-all bg-white/10 hover:bg-white/15 text-slate-200 border border-white/15";
+            }
+        }
+
+        function prononcerVoyelle(texteArabe, sonFr) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(texteArabe);
+                utterance.lang = 'ar-SA';
+                utterance.rate = 0.85;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        const bonnesReponses = { 1: 'kasra', 2: 'damma', 3: 'fatha' };
+        const reponsesValidees = {};
+
+        function verifierReponse(numQuestion, choix, btnEl) {
+            if (reponsesValidees[numQuestion]) return;
+            if (choix === bonnesReponses[numQuestion]) {
+                reponsesValidees[numQuestion] = true;
+                btnEl.className = "px-4 py-2 rounded-xl text-xs font-black bg-emerald-500/30 text-emerald-200 border border-emerald-300/60";
+                const score = Object.keys(reponsesValidees).length;
+                document.getElementById('scoreExerciceLecon2').textContent = `Score : ${score} / 3`;
+                if (score === 3) {
+                    try {
+                        const raw = localStorage.getItem('coranAppLeconsCompletees');
+                        const arr = raw ? JSON.parse(raw) : [];
+                        const liste = Array.isArray(arr) ? arr : [];
+                        if (!liste.includes('lecon2')) {
+                            liste.push('lecon2');
+                            localStorage.setItem('coranAppLeconsCompletees', JSON.stringify(liste));
+                        }
+                    } catch (_) {}
+                }
+            } else {
+                btnEl.className = "px-4 py-2 rounded-xl text-xs font-extrabold bg-rose-500/25 text-rose-200 border border-rose-400/50";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
